@@ -1,4 +1,4 @@
-## Xash3D serverfucker by Flying With Yarrak
+## Xash3D serverfucker by reBash
 
 ## 1.2 changelog:
 
@@ -15,6 +15,6 @@ added random playload generation
 added new attack mod
 
 
-youtube - https://youtube.com/@maysk1yfuckjs
-telegram - https://t.me/rebashshitpost
-demonstration - https://youtu.be/ppXbHEls7eA?is=SwH4KC9xe5uY1uuo
+## youtube - https://youtube.com/@maysk1yfuckjs
+## telegram - https://t.me/rebashshitpost
+## demonstration - https://youtu.be/ppXbHEls7eA?is=SwH4KC9xe5uY1uuo
