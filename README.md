@@ -6,7 +6,13 @@ added second attack mod(info flood)
 
 code rewritten
 
-added random playload generation 
+added random playload generation
+
+
+## 1.3 changelog:
+
+
+added new attack mod
 
 
 youtube - https://youtube.com/@maysk1yfuckjs
